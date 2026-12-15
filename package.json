@@ -1,0 +1,27 @@
+{
+  "name": "seoyeonlab.github.io",
+  "version": "1.0.0",
+  "description": "Personal Engineering Blog &amp; Portfolio — Snowflake, Data Architecture, Governance and AI.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seoyeonlab/seoyeonlab.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/seoyeonlab/seoyeonlab.github.io/issues"
+  },
+  "homepage": "https://github.com/seoyeonlab/seoyeonlab.github.io#readme",
+  "dependencies": {
+    "astro": "^7.5.1"
+  }
+}
