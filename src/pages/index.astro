@@ -1,46 +1,12 @@
 ---
-const siteName = "Seoyeon Lab";
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+const topics = ['Snowflake','Data Engineering','Data Governance','AI & Agents','System Architecture','Automation'];
 ---
-
-<!doctype html>
-<html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{siteName}</title>
-  </head>
-  <body>
-    <main>
-      <p>PERSONAL ENGINEERING JOURNAL</p>
-      <h1>{siteName}</h1>
-      <h2>Never stop learning.</h2>
-      <p>Learn · Build · Share · Grow</p>
-      <p>Snowflake · Data Engineering · Governance · AI</p>
-    </main>
-  </body>
-</html>
-
-<style>
-  body {
-    margin: 0;
-    background: #14243b;
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-  }
-
-  main {
-    max-width: 1000px;
-    margin: auto;
-    padding: 120px 40px;
-  }
-
-  h1 {
-    font-size: 56px;
-    margin-bottom: 24px;
-  }
-
-  p {
-    color: #b5c7de;
-    line-height: 1.8;
-  }
-</style>
+<BaseLayout>
+<section class="hero"><div class="wrap hero-inner"><div><p class="eyebrow">DATA ENGINEERING / INTELLIGENT SYSTEMS</p><h1>Engineering data.<br/><span>Building knowledge.</span></h1><p class="intro">Hi, I'm Seoyeon Cho. I explore data platforms, governance, and AI through hands-on engineering.</p><div class="actions"><a class="button primary" href="/articles/">Explore articles →</a><a class="button outline" href="/projects/">View projects</a></div></div><div class="hero-aside" aria-hidden="true"><div class="orbit"><span>01 / LEARN</span><span>02 / BUILD</span><span>03 / SHARE</span><span>04 / GROW</span></div><p>FROM KNOWLEDGE TO SYSTEMS</p></div></div></section>
+<section class="wrap section"><div class="section-heading"><div><p class="eyebrow">01 / ENGINEERING LAB</p><h2>Featured Projects</h2></div><a href="/projects/">All projects →</a></div><div class="project-grid"><ProjectCard title="Seoyeon Lab Engine" description="A Notion-based knowledge and content pipeline, designed around metadata, validation, and publication approval." tags={['Notion','Python','GitHub']} status="In development" href="/projects/#engine"/><ProjectCard title="Data Governance Lab" description="An independent exploration of metadata-driven governance and access policies using synthetic data." tags={['Snowflake','RBAC','AI']} status="Planned" href="/projects/#governance"/></div></section>
+<section class="wrap section"><div class="section-heading"><div><p class="eyebrow">02 / ENGINEERING JOURNAL</p><h2>Articles</h2></div><a href="/articles/">All articles →</a></div><ArticleCard series="BUILDING SEOYEON LAB / PART 01" title="개인 기술 자산 관리 시스템의 요구사항과 아키텍처" description="기술 기록을 개인 자산으로 관리하기 위한 콘텐츠 파이프라인 설계."/></section>
+<section class="wrap section"><p class="eyebrow">03 / KNOWLEDGE MAP</p><h2>Topics I explore</h2><div class="topic-grid">{topics.map((topic,i)=><div><span>0{i+1}</span>{topic}</div>)}</div></section>
+</BaseLayout>

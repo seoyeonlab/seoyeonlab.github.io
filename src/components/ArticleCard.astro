@@ -1,0 +1,4 @@
+---
+const { title, description, series, href } = Astro.props;
+---
+<article class="article-card"><span class="eyebrow">{series}</span><h3 lang="ko">{href ? <a href={href}>{title} →</a> : title}</h3><p lang="ko">{description}</p>{!href && <span class="status">In preparation</span>}</article>

@@ -1,0 +1,4 @@
+---
+const { title, description, tags = [], status, href } = Astro.props;
+---
+<article class="project-card"><div class="card-top"><span class="eyebrow">ENGINEERING PROJECT</span><span class="status">{status}</span></div><h3>{href ? <a href={href}>{title} ↗</a> : title}</h3><p>{description}</p><div class="tags">{tags.map((tag) => <span>{tag}</span>)}</div></article>

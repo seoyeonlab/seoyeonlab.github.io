@@ -1,0 +1,5 @@
+---
+import BaseLayout from './BaseLayout.astro';
+const {frontmatter} = Astro.props;
+---
+<BaseLayout title={frontmatter.title} description={frontmatter.description} lang="ko"><article class="wrap section prose"><a href="/articles/">← Articles</a><p class="eyebrow">{frontmatter.series}</p><h1>{frontmatter.title}</h1><p class="article-date">{frontmatter.date}</p><slot/></article></BaseLayout>
