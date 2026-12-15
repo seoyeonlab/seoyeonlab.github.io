@@ -1,5 +1,19 @@
 ---
 import BaseLayout from './BaseLayout.astro';
-const {frontmatter} = Astro.props;
+import { episodeLabel, validSeriesId } from '../lib/article-meta';
+const { frontmatter: f } = Astro.props;
+const label = episodeLabel(f);
 ---
-<BaseLayout title={frontmatter.title} description={frontmatter.description} lang="ko"><article class="wrap section prose"><a href="/articles/">← Articles</a><p class="eyebrow">{frontmatter.series}</p><h1>{frontmatter.title}</h1><p class="article-date">{frontmatter.date}</p><slot/></article></BaseLayout>
+<BaseLayout title={f.title} description={f.description} lang="en">
+  <article class="wrap section prose">
+    <a href="/articles/">← Articles</a>
+    <div class="article-meta">
+      {f.series && <span class="series-label">SERIES {validSeriesId(f.seriesId) ? <a class="series-chip" href={`/series/${f.seriesId}/`}>{f.series}</a> : <span>{f.series}</span>}</span>}
+      {label && <span class="eyebrow">{label}</span>}
+    </div>
+    <h1 lang={f.language ?? 'ko'}>{f.title}</h1>
+    <p class="article-date">{[f.author,f.date].filter(Boolean).join(' · ')}</p>
+    {f.tags?.length > 0 && <div class="tags">{f.tags.map((tag: string) => <span>{tag}</span>)}</div>}
+    <div lang={f.language ?? 'ko'}><slot/></div>
+  </article>
+</BaseLayout>

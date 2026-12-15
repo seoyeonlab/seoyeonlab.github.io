@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { series, byEpisode } from '../../lib/articles';
+export function getStaticPaths() { return series.map(s => ({ params: { seriesId: s.id }, props: { entry: s } })); }
+const { entry } = Astro.props;
+const main = entry.posts.filter(p => p.articleType !== 'deep-dive').sort(byEpisode);
+const deep = entry.posts.filter(p => p.articleType === 'deep-dive').sort(byEpisode);
+---
+<BaseLayout title={entry.title} description={entry.description}>
+  <section class="wrap section page-intro"><a class="series-explore" href="/series/">← All Series</a><p class="eyebrow">ENGINEERING SERIES</p><h1>{entry.title}</h1><p>{entry.description}</p></section>
+  <section class="wrap section"><h2>Main Articles</h2>{main.length ? main.map(p => <ArticleCard {...p}/>) : <p class="empty-state">Published main articles will appear here.</p>}</section>
+  <section class="wrap section"><h2>Deep Dives</h2>{deep.length ? deep.map(p => <ArticleCard {...p}/>) : <p class="empty-state">Published deep dives will appear here.</p>}</section>
+</BaseLayout>

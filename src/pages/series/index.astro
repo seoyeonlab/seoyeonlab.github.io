@@ -1,0 +1,8 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { series } from '../../lib/articles';
+---
+<BaseLayout title="Series">
+  <section class="wrap section page-intro"><p class="eyebrow">KNOWLEDGE &amp; ENGINEERING</p><h1>Series</h1><p>Explore engineering projects through connected articles.</p></section>
+  <section class="wrap section series-grid">{series.map((s,i) => <article class="article-card"><p class="eyebrow">{String(i+1).padStart(2,'0')} / ENGINEERING SERIES</p><h2><a href={`/series/${s.id}/`}>{s.title}</a></h2><p>{s.description}</p><p class="article-date">{s.posts.length} published {s.posts.length === 1 ? 'article' : 'articles'}</p><a class="series-explore" href={`/series/${s.id}/`}>Explore series →</a></article>)}</section>
+</BaseLayout>

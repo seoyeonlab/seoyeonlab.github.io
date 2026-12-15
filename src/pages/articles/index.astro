@@ -1,6 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
-const posts = Object.entries(import.meta.glob('./*.md', {eager:true})).map(([path,post])=>({ ...post.frontmatter, href:post.url ?? `/articles/${path.split('/').pop().replace(/\.md$/,'')}/` })).sort((a,b)=>String(b.date??'').localeCompare(String(a.date??'')));
+import { posts, series } from '../../lib/articles';
 ---
-<BaseLayout title="Articles"><section class="wrap section page-intro"><p class="eyebrow">ENGINEERING JOURNAL</p><h1>Articles</h1><p>Technical explorations, implementation notes, and design decisions.</p></section><section class="wrap section">{posts.length ? posts.map(p=><ArticleCard title={p.title} description={p.description} series={p.series??'ENGINEERING JOURNAL'} href={p.href}/>) : <ArticleCard series="BUILDING SEOYEON LAB / PART 01" title="개인 기술 자산 관리 시스템의 요구사항과 아키텍처" description="첫 번째 글을 준비하고 있습니다. 공개 검토 후 발행합니다."/>}</section></BaseLayout>
+<BaseLayout title="Articles">
+  <section class="wrap section page-intro"><p class="eyebrow">ENGINEERING JOURNAL</p><h1>Articles</h1><p>Technical explorations, implementation notes, and design decisions.</p></section>
+  <section class="wrap section"><div class="section-heading"><h2>Explore Series</h2><a href="/series/">All series →</a></div><div class="series-links">{series.map(s => <a class="series-chip" href={`/series/${s.id}/`}>{s.title}</a>)}</div></section>
+  <section class="wrap section"><h2>All Articles</h2>{posts.length ? posts.map(p => <ArticleCard {...p}/>) : <p class="empty-state">No published articles yet.</p>}</section>
+</BaseLayout>

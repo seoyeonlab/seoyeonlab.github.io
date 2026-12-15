@@ -1,4 +1,16 @@
 ---
-const { title, description, series, href } = Astro.props;
+import { episodeLabel, validSeriesId } from '../lib/article-meta';
+const { title, description, series, seriesId, href, articleType, episode, language = 'ko', author, date, tags = [] } = Astro.props;
+const label = episodeLabel({ articleType, episode });
 ---
-<article class="article-card"><span class="eyebrow">{series}</span><h3 lang="ko">{href ? <a href={href}>{title} →</a> : title}</h3><p lang="ko">{description}</p>{!href && <span class="status">In preparation</span>}</article>
+<article class="article-card">
+  <div class="article-meta">
+    {series && <span class="series-label">SERIES {validSeriesId(seriesId) ? <a class="series-chip" href={`/series/${seriesId}/`}>{series}</a> : <span>{series}</span>}</span>}
+    {label && <span class="eyebrow">{label}</span>}
+  </div>
+  <h3 lang={language}>{href ? <a href={href}>{title} →</a> : title}</h3>
+  {description && <p lang={language}>{description}</p>}
+  {(author || date) && <p class="article-date">{[author,date].filter(Boolean).join(' · ')}</p>}
+  {tags.length > 0 && <div class="tags">{tags.map((tag: string) => <span>{tag}</span>)}</div>}
+  {!href && <span class="status">In preparation</span>}
+</article>
