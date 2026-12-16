@@ -1,27 +1,97 @@
 {
   "updated": "2026-12-16",
   "metrics": [
-    {"label":"Regression tests", "value":"165 / 165", "detail":"Passed in local environment"},
-    {"label":"Latest module", "value":"v0.6", "detail":"Publication Handoff"},
-    {"label":"Pipeline publications", "value":"01", "detail":"Human-assisted · Tistory"},
-    {"label":"Artifact integrity", "value":"2 / 2", "detail":"SHA-256 verified"}
+    {
+      "label": "Regression tests",
+      "value": "172 / 172",
+      "detail": "Passed in local environment"
+    },
+    {
+      "label": "Latest module",
+      "value": "v0.7",
+      "detail": "Multi-content Processing"
+    },
+    {
+      "label": "Pipeline publications",
+      "value": "02",
+      "detail": "Human-assisted · Tistory"
+    },
+    {
+      "label": "Artifact integrity",
+      "value": "2 / 2",
+      "detail": "SHA-256 verified"
+    }
   ],
   "capabilities": [
-    {"name":"Notion extraction & normalization", "verified":true},
-    {"name":"Markdown & HTML transformation", "verified":true},
-    {"name":"Content versioning & archive", "verified":true},
-    {"name":"Idempotency & artifact integrity", "verified":true},
-    {"name":"Pre-publication validation", "verified":true},
-    {"name":"Publication payload & handoff", "verified":true},
-    {"name":"First human-assisted publication", "verified":true},
-    {"name":"Publication event ledger", "verified":false},
-    {"name":"Multi-content processing", "verified":false},
-    {"name":"Asset management & image mapping", "verified":false},
-    {"name":"Full publication automation", "verified":false}
+    {
+      "name": "Notion extraction & normalization",
+      "verified": true
+    },
+    {
+      "name": "Markdown & HTML transformation",
+      "verified": true
+    },
+    {
+      "name": "Content versioning & archive",
+      "verified": true
+    },
+    {
+      "name": "Idempotency & artifact integrity",
+      "verified": true
+    },
+    {
+      "name": "Pre-publication validation",
+      "verified": true
+    },
+    {
+      "name": "Publication payload & handoff",
+      "verified": true
+    },
+    {
+      "name": "First human-assisted publication",
+      "verified": true
+    },
+    {
+      "name": "Publication event ledger",
+      "verified": false
+    },
+    {
+      "name": "Multi-content processing (2 supported IDs)",
+      "verified": true
+    },
+    {
+      "name": "Asset management & image mapping",
+      "verified": false
+    },
+    {
+      "name": "Full publication automation",
+      "verified": false
+    }
   ],
   "milestones": [
-    {"date":"2026-12-15", "title":"Project kickoff & website MVP", "description":"Notion registry, Astro website, CI/CD and first architecture article.", "href":"/articles/personal-knowledge-engineering-01/"},
-    {"date":"2026-12-16", "title":"Versioned content & validation", "description":"Approved HTML snapshot, idempotent reuse and verified artifact hashes.", "href":"/articles/content-versioning-architecture/"},
-    {"date":"2026-12-16", "title":"First end-to-end assisted publication", "description":"165 regression tests passed locally. Approved HTML delivered to Tistory through a human-reviewed handoff.", "href":"https://tina-dev-story.tistory.com/419"}
+    {
+      "date": "2026-12-15",
+      "title": "Project kickoff & website MVP",
+      "description": "Notion registry, Astro website, CI/CD and first architecture article.",
+      "href": "/articles/personal-knowledge-engineering-01/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Versioned content & validation",
+      "description": "Approved HTML snapshot, idempotent reuse and verified artifact hashes.",
+      "href": "/articles/content-versioning-architecture/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "First end-to-end assisted publication",
+      "description": "165 regression tests passed locally. Approved HTML delivered to Tistory through a human-reviewed handoff.",
+      "href": "https://tina-dev-story.tistory.com/419"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Multi-content processing & second assisted publication",
+      "description": "172 regression tests passed locally. Two configured content IDs, isolated archives and automatic exclusion of editorial blocks. Second Tistory publication completed with manually added tags.",
+      "href": "https://tina-dev-story.tistory.com/420"
+    }
   ]
 }
