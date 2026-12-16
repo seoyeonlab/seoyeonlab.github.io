@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="744" viewBox="0 0 900 744" role="img" aria-label="Artifact Lineage &amp; Publication Events"><rect width="900" height="744" rx="14" fill="#ffffff"/><rect x="1" y="1" width="898" height="742" rx="14" fill="none" stroke="#c8d5e3"/><text x="32" y="31" font-family="DejaVu Sans" font-size="12" font-weight="bold" letter-spacing="1.7" fill="#54789f">SEOYEON LAB / TARGET DESIGN</text><text x="32" y="61" font-family="DejaVu Sans" font-size="22" font-weight="bold" fill="#19334f">Figure 05. Artifact Lineage &amp; Publication Events</text><path d="M32 76 H868" stroke="#dce5ee"/><g transform="translate(36.00,88) scale(1.5235)"><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 369)">
+<title>G</title>
+<!-- N -->
+<g id="node1" class="node">
+<title>N</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M165,-351C165,-351 12,-351 12,-351 6,-351 0,-345 0,-339 0,-339 0,-327 0,-327 0,-321 6,-315 12,-315 12,-315 165,-315 165,-315 171,-315 177,-321 177,-327 177,-327 177,-339 177,-339 177,-345 171,-351 165,-351"/>
+<text text-anchor="middle" x="88.5" y="-329.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Notion source revision</text>
+</g>
+<!-- R -->
+<g id="node3" class="node">
+<title>R</title>
+<path fill="#19334f" stroke="#8da2b9" d="M236,-288C236,-288 171,-288 171,-288 165,-288 159,-282 159,-276 159,-276 159,-264 159,-264 159,-258 165,-252 171,-252 171,-252 236,-252 236,-252 242,-252 248,-258 248,-264 248,-264 248,-276 248,-276 248,-282 242,-288 236,-288"/>
+<text text-anchor="middle" x="203.5" y="-266.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Renderer</text>
+</g>
+<!-- N&#45;&gt;R -->
+<g id="edge1" class="edge">
+<title>N&#45;&gt;R</title>
+<path fill="none" stroke="#71869e" d="M120.84,-314.85C134.55,-307.57 150.64,-299.04 164.96,-291.44"/>
+<polygon fill="#71869e" stroke="#71869e" points="166.37,-293.47 171.4,-288.03 164.07,-289.14 166.37,-293.47"/>
+</g>
+<!-- G -->
+<g id="node2" class="node">
+<title>G</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M424.5,-351C424.5,-351 212.5,-351 212.5,-351 206.5,-351 200.5,-345 200.5,-339 200.5,-339 200.5,-327 200.5,-327 200.5,-321 206.5,-315 212.5,-315 212.5,-315 424.5,-315 424.5,-315 430.5,-315 436.5,-321 436.5,-327 436.5,-327 436.5,-339 436.5,-339 436.5,-345 430.5,-351 424.5,-351"/>
+<text text-anchor="middle" x="318.5" y="-329.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Engine commit &amp; configuration</text>
+</g>
+<!-- G&#45;&gt;R -->
+<g id="edge2" class="edge">
+<title>G&#45;&gt;R</title>
+<path fill="none" stroke="#71869e" d="M286.16,-314.85C272.45,-307.57 256.36,-299.04 242.04,-291.44"/>
+<polygon fill="#71869e" stroke="#71869e" points="242.93,-289.14 235.6,-288.03 240.63,-293.47 242.93,-289.14"/>
+</g>
+<!-- B -->
+<g id="node4" class="node">
+<title>B</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M176,-225C176,-225 97,-225 97,-225 91,-225 85,-219 85,-213 85,-213 85,-201 85,-201 85,-195 91,-189 97,-189 97,-189 176,-189 176,-189 182,-189 188,-195 188,-201 188,-201 188,-213 188,-213 188,-219 182,-225 176,-225"/>
+<text text-anchor="middle" x="136.5" y="-203.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Body HTML</text>
+</g>
+<!-- R&#45;&gt;B -->
+<g id="edge3" class="edge">
+<title>R&#45;&gt;B</title>
+<path fill="none" stroke="#71869e" d="M184.48,-251.68C177.06,-244.93 168.47,-237.11 160.62,-229.96"/>
+<polygon fill="#71869e" stroke="#71869e" points="162.16,-228.05 155.34,-225.15 158.86,-231.67 162.16,-228.05"/>
+</g>
+<!-- P -->
+<g id="node5" class="node">
+<title>P</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M320,-225C320,-225 223,-225 223,-225 217,-225 211,-219 211,-213 211,-213 211,-201 211,-201 211,-195 217,-189 223,-189 223,-189 320,-189 320,-189 326,-189 332,-195 332,-201 332,-201 332,-213 332,-213 332,-219 326,-225 320,-225"/>
+<text text-anchor="middle" x="271.5" y="-203.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Preview HTML</text>
+</g>
+<!-- R&#45;&gt;P -->
+<g id="edge4" class="edge">
+<title>R&#45;&gt;P</title>
+<path fill="none" stroke="#71869e" d="M222.8,-251.68C230.33,-244.93 239.05,-237.11 247.02,-229.96"/>
+<polygon fill="#71869e" stroke="#71869e" points="248.81,-231.65 252.38,-225.15 245.54,-228 248.81,-231.65"/>
+</g>
+<!-- M -->
+<g id="node7" class="node">
+<title>M</title>
+<path fill="#dce8f3" stroke="#8da2b9" d="M335.5,-162C335.5,-162 207.5,-162 207.5,-162 201.5,-162 195.5,-156 195.5,-150 195.5,-150 195.5,-138 195.5,-138 195.5,-132 201.5,-126 207.5,-126 207.5,-126 335.5,-126 335.5,-126 341.5,-126 347.5,-132 347.5,-138 347.5,-138 347.5,-150 347.5,-150 347.5,-156 341.5,-162 335.5,-162"/>
+<text text-anchor="middle" x="271.5" y="-140.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Snapshot manifest</text>
+</g>
+<!-- B&#45;&gt;M -->
+<g id="edge5" class="edge">
+<title>B&#45;&gt;M</title>
+<path fill="none" stroke="#71869e" d="M174.46,-188.85C190.85,-181.44 210.13,-172.73 227.17,-165.03"/>
+<polygon fill="#71869e" stroke="#71869e" points="228.45,-167.14 233.82,-162.03 226.43,-162.68 228.45,-167.14"/>
+</g>
+<!-- P&#45;&gt;M -->
+<g id="edge6" class="edge">
+<title>P&#45;&gt;M</title>
+<path fill="none" stroke="#71869e" d="M271.5,-188.68C271.5,-182.71 271.5,-175.9 271.5,-169.46"/>
+<polygon fill="#71869e" stroke="#71869e" points="273.95,-169.15 271.5,-162.15 269.05,-169.15 273.95,-169.15"/>
+</g>
+<!-- A -->
+<g id="node6" class="node">
+<title>A</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M495.5,-225C495.5,-225 367.5,-225 367.5,-225 361.5,-225 355.5,-219 355.5,-213 355.5,-213 355.5,-201 355.5,-201 355.5,-195 361.5,-189 367.5,-189 367.5,-189 495.5,-189 495.5,-189 501.5,-189 507.5,-195 507.5,-201 507.5,-201 507.5,-213 507.5,-213 507.5,-219 501.5,-225 495.5,-225"/>
+<text text-anchor="middle" x="431.5" y="-203.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Approval evidence</text>
+</g>
+<!-- A&#45;&gt;M -->
+<g id="edge7" class="edge">
+<title>A&#45;&gt;M</title>
+<path fill="none" stroke="#71869e" d="M386.51,-188.85C366.66,-181.28 343.22,-172.34 322.71,-164.52"/>
+<polygon fill="#71869e" stroke="#71869e" points="323.57,-162.23 316.16,-162.03 321.82,-166.81 323.57,-162.23"/>
+</g>
+<!-- E -->
+<g id="node8" class="node">
+<title>E</title>
+<path fill="#f3f6fa" stroke="#8da2b9" stroke-dasharray="5,2" d="M354.5,-99C354.5,-99 188.5,-99 188.5,-99 182.5,-99 176.5,-93 176.5,-87 176.5,-87 176.5,-75 176.5,-75 176.5,-69 182.5,-63 188.5,-63 188.5,-63 354.5,-63 354.5,-63 360.5,-63 366.5,-69 366.5,-75 366.5,-75 366.5,-87 366.5,-87 366.5,-93 360.5,-99 354.5,-99"/>
+<text text-anchor="middle" x="271.5" y="-77.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Publication event ledger</text>
+</g>
+<!-- M&#45;&gt;E -->
+<g id="edge8" class="edge">
+<title>M&#45;&gt;E</title>
+<path fill="none" stroke="#71869e" stroke-dasharray="5,2" d="M271.5,-125.68C271.5,-119.71 271.5,-112.9 271.5,-106.46"/>
+<polygon fill="#71869e" stroke="#71869e" points="273.95,-106.15 271.5,-99.15 269.05,-106.15 273.95,-106.15"/>
+</g>
+<!-- T -->
+<g id="node9" class="node">
+<title>T</title>
+<path fill="#f3f6fa" stroke="#8da2b9" stroke-dasharray="5,2" d="M311.5,-36C311.5,-36 231.5,-36 231.5,-36 225.5,-36 219.5,-30 219.5,-24 219.5,-24 219.5,-12 219.5,-12 219.5,-6 225.5,0 231.5,0 231.5,0 311.5,0 311.5,0 317.5,0 323.5,-6 323.5,-12 323.5,-12 323.5,-24 323.5,-24 323.5,-30 317.5,-36 311.5,-36"/>
+<text text-anchor="middle" x="271.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Tistory URL</text>
+</g>
+<!-- E&#45;&gt;T -->
+<g id="edge9" class="edge">
+<title>E&#45;&gt;T</title>
+<path fill="none" stroke="#71869e" stroke-dasharray="5,2" d="M271.5,-62.68C271.5,-56.71 271.5,-49.9 271.5,-43.46"/>
+<polygon fill="#71869e" stroke="#71869e" points="273.95,-43.15 271.5,-36.15 269.05,-43.15 273.95,-43.15"/>
+</g>
+</g>
+</g><path d="M32 693 H868" stroke="#dce5ee"/><text x="32" y="715" font-family="DejaVu Sans" font-size="12" fill="#426384">Personal Knowledge Engineering</text><text x="868" y="715" font-family="DejaVu Sans" font-size="11" text-anchor="end" fill="#426384">© 2026 Seoyeon Cho · All Rights Reserved</text></svg>

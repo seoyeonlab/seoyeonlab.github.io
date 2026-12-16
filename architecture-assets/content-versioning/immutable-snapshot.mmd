@@ -1,0 +1,8 @@
+flowchart TD
+ A["Approved artifact"] --> H["Calculate SHA-256"]
+ H --> V{"Matches approved hash?"}
+ V -->|No| X["Stop and review"]
+ V -->|Yes| C{"Matches latest snapshot?"}
+ C -->|Yes| R["Reuse latest version"]
+ C -->|No| N["Create next version"]
+ N --> P["Preserve earlier snapshots"]

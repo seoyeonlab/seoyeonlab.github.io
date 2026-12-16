@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="888" viewBox="0 0 900 888" role="img" aria-label="Atomic Archive Commit"><rect width="900" height="888" rx="14" fill="#ffffff"/><rect x="1" y="1" width="898" height="886" rx="14" fill="none" stroke="#c8d5e3"/><text x="32" y="31" font-family="DejaVu Sans" font-size="12" font-weight="bold" letter-spacing="1.7" fill="#54789f">SEOYEON LAB / ARCHITECTURE DESIGN</text><text x="32" y="61" font-family="DejaVu Sans" font-size="22" font-weight="bold" fill="#19334f">Figure 04. Atomic Archive Commit</text><path d="M32 76 H868" stroke="#dce5ee"/><g transform="translate(104.74,88) scale(1.6500)"><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 427)">
+<title>G</title>
+<!-- L -->
+<g id="node1" class="node">
+<title>L</title>
+<path fill="#19334f" stroke="#8da2b9" d="M237,-409C237,-409 151,-409 151,-409 145,-409 139,-403 139,-397 139,-397 139,-385 139,-385 139,-379 145,-373 151,-373 151,-373 237,-373 237,-373 243,-373 249,-379 249,-385 249,-385 249,-397 249,-397 249,-403 243,-409 237,-409"/>
+<text text-anchor="middle" x="194" y="-387.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Acquire lock</text>
+</g>
+<!-- S -->
+<g id="node2" class="node">
+<title>S</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M253.5,-344C253.5,-344 134.5,-344 134.5,-344 128.5,-344 122.5,-338 122.5,-332 122.5,-332 122.5,-320 122.5,-320 122.5,-314 128.5,-308 134.5,-308 134.5,-308 253.5,-308 253.5,-308 259.5,-308 265.5,-314 265.5,-320 265.5,-320 265.5,-332 265.5,-332 265.5,-338 259.5,-344 253.5,-344"/>
+<text text-anchor="middle" x="194" y="-322.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Staging directory</text>
+</g>
+<!-- L&#45;&gt;S -->
+<g id="edge1" class="edge">
+<title>L&#45;&gt;S</title>
+<path fill="none" stroke="#71869e" d="M194,-372.78C194,-366.26 194,-358.69 194,-351.61"/>
+<polygon fill="#71869e" stroke="#71869e" points="196.45,-351.19 194,-344.19 191.55,-351.19 196.45,-351.19"/>
+</g>
+<!-- W -->
+<g id="node3" class="node">
+<title>W</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M290.5,-279C290.5,-279 97.5,-279 97.5,-279 91.5,-279 85.5,-273 85.5,-267 85.5,-267 85.5,-245 85.5,-245 85.5,-239 91.5,-233 97.5,-233 97.5,-233 290.5,-233 290.5,-233 296.5,-233 302.5,-239 302.5,-245 302.5,-245 302.5,-267 302.5,-267 302.5,-273 296.5,-279 290.5,-279"/>
+<text text-anchor="middle" x="194" y="-259.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Write article.html</text>
+<text text-anchor="middle" x="194" y="-245.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">preview.html · manifest.json</text>
+</g>
+<!-- S&#45;&gt;W -->
+<g id="edge2" class="edge">
+<title>S&#45;&gt;W</title>
+<path fill="none" stroke="#71869e" d="M194,-307.84C194,-301.29 194,-293.62 194,-286.26"/>
+<polygon fill="#71869e" stroke="#71869e" points="196.45,-286.05 194,-279.05 191.55,-286.05 196.45,-286.05"/>
+</g>
+<!-- F -->
+<g id="node4" class="node">
+<title>F</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M182.2,-201.81C182.2,-201.81 33.8,-174.19 33.8,-174.19 27.9,-173.1 27.9,-170.9 33.8,-169.81 33.8,-169.81 182.2,-142.19 182.2,-142.19 188.1,-141.1 199.9,-141.1 205.8,-142.19 205.8,-142.19 354.2,-169.81 354.2,-169.81 360.1,-170.9 360.1,-173.1 354.2,-174.19 354.2,-174.19 205.8,-201.81 205.8,-201.81 199.9,-202.9 188.1,-202.9 182.2,-201.81"/>
+<text text-anchor="middle" x="194" y="-168.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">All writes succeeded?</text>
+</g>
+<!-- W&#45;&gt;F -->
+<g id="edge3" class="edge">
+<title>W&#45;&gt;F</title>
+<path fill="none" stroke="#71869e" d="M194,-232.59C194,-226.05 194,-218.7 194,-211.46"/>
+<polygon fill="#71869e" stroke="#71869e" points="196.45,-211.29 194,-204.29 191.55,-211.29 196.45,-211.29"/>
+</g>
+<!-- R -->
+<g id="node5" class="node">
+<title>R</title>
+<path fill="#e3efe8" stroke="#8da2b9" d="M174,-101C174,-101 12,-101 12,-101 6,-101 0,-95 0,-89 0,-89 0,-77 0,-77 0,-71 6,-65 12,-65 12,-65 174,-65 174,-65 180,-65 186,-71 186,-77 186,-77 186,-89 186,-89 186,-95 180,-101 174,-101"/>
+<text text-anchor="middle" x="93" y="-79.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Rename to final version</text>
+</g>
+<!-- F&#45;&gt;R -->
+<g id="edge4" class="edge">
+<title>F&#45;&gt;R</title>
+<path fill="none" stroke="#71869e" d="M164.24,-145.37C149.65,-132.8 132.27,-117.83 118.33,-105.82"/>
+<polygon fill="#71869e" stroke="#71869e" points="119.87,-103.91 112.97,-101.2 116.67,-107.63 119.87,-103.91"/>
+<text text-anchor="middle" x="149" y="-118" font-family="DejaVu Sans" font-size="10.00" fill="#426384">Yes</text>
+</g>
+<!-- C -->
+<g id="node6" class="node">
+<title>C</title>
+<path fill="#f8e8e5" stroke="#8da2b9" d="M370.5,-101C370.5,-101 221.5,-101 221.5,-101 215.5,-101 209.5,-95 209.5,-89 209.5,-89 209.5,-77 209.5,-77 209.5,-71 215.5,-65 221.5,-65 221.5,-65 370.5,-65 370.5,-65 376.5,-65 382.5,-71 382.5,-77 382.5,-77 382.5,-89 382.5,-89 382.5,-95 376.5,-101 370.5,-101"/>
+<text text-anchor="middle" x="296" y="-79.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Abort &amp; clean staging</text>
+</g>
+<!-- F&#45;&gt;C -->
+<g id="edge5" class="edge">
+<title>F&#45;&gt;C</title>
+<path fill="none" stroke="#71869e" d="M224.05,-145.37C238.79,-132.8 256.34,-117.83 270.42,-105.82"/>
+<polygon fill="#71869e" stroke="#71869e" points="272.1,-107.61 275.83,-101.2 268.92,-103.88 272.1,-107.61"/>
+<text text-anchor="middle" x="264" y="-118" font-family="DejaVu Sans" font-size="10.00" fill="#426384">No</text>
+</g>
+<!-- U -->
+<g id="node7" class="node">
+<title>U</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M238,-36C238,-36 150,-36 150,-36 144,-36 138,-30 138,-24 138,-24 138,-12 138,-12 138,-6 144,0 150,0 150,0 238,0 238,0 244,0 250,-6 250,-12 250,-12 250,-24 250,-24 250,-30 244,-36 238,-36"/>
+<text text-anchor="middle" x="194" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Release lock</text>
+</g>
+<!-- R&#45;&gt;U -->
+<g id="edge6" class="edge">
+<title>R&#45;&gt;U</title>
+<path fill="none" stroke="#71869e" d="M120.33,-64.95C132.68,-57.25 147.39,-48.07 160.41,-39.95"/>
+<polygon fill="#71869e" stroke="#71869e" points="162,-41.85 166.65,-36.06 159.41,-37.69 162,-41.85"/>
+</g>
+<!-- C&#45;&gt;U -->
+<g id="edge7" class="edge">
+<title>C&#45;&gt;U</title>
+<path fill="none" stroke="#71869e" d="M268.4,-64.95C255.92,-57.25 241.07,-48.07 227.92,-39.95"/>
+<polygon fill="#71869e" stroke="#71869e" points="228.87,-37.66 221.62,-36.06 226.29,-41.83 228.87,-37.66"/>
+</g>
+</g>
+</g><path d="M32 837 H868" stroke="#dce5ee"/><text x="32" y="859" font-family="DejaVu Sans" font-size="12" fill="#426384">Personal Knowledge Engineering</text><text x="868" y="859" font-family="DejaVu Sans" font-size="11" text-anchor="end" fill="#426384">© 2026 Seoyeon Cho · All Rights Reserved</text></svg>

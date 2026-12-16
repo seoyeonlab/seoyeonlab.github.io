@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="699" viewBox="0 0 900 699" role="img" aria-label="Immutable Snapshot &amp; Change Detection"><rect width="900" height="699" rx="14" fill="#ffffff"/><rect x="1" y="1" width="898" height="697" rx="14" fill="none" stroke="#c8d5e3"/><text x="32" y="31" font-family="DejaVu Sans" font-size="12" font-weight="bold" letter-spacing="1.7" fill="#54789f">SEOYEON LAB / ARCHITECTURE DESIGN</text><text x="32" y="61" font-family="DejaVu Sans" font-size="22" font-weight="bold" fill="#19334f">Figure 03. Immutable Snapshot &amp; Change Detection</text><path d="M32 76 H868" stroke="#dce5ee"/><g transform="translate(36.00,88) scale(1.1516)"><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 455)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#19334f" stroke="#8da2b9" d="M254,-437C254,-437 134,-437 134,-437 128,-437 122,-431 122,-425 122,-425 122,-413 122,-413 122,-407 128,-401 134,-401 134,-401 254,-401 254,-401 260,-401 266,-407 266,-413 266,-413 266,-425 266,-425 266,-431 260,-437 254,-437"/>
+<text text-anchor="middle" x="194" y="-415.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Approved artifact</text>
+</g>
+<!-- H -->
+<g id="node2" class="node">
+<title>H</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M257.5,-372C257.5,-372 130.5,-372 130.5,-372 124.5,-372 118.5,-366 118.5,-360 118.5,-360 118.5,-348 118.5,-348 118.5,-342 124.5,-336 130.5,-336 130.5,-336 257.5,-336 257.5,-336 263.5,-336 269.5,-342 269.5,-348 269.5,-348 269.5,-360 269.5,-360 269.5,-366 263.5,-372 257.5,-372"/>
+<text text-anchor="middle" x="194" y="-350.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Calculate SHA&#45;256</text>
+</g>
+<!-- A&#45;&gt;H -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;H</title>
+<path fill="none" stroke="#71869e" d="M194,-400.78C194,-394.26 194,-386.69 194,-379.61"/>
+<polygon fill="#71869e" stroke="#71869e" points="196.45,-379.19 194,-372.19 191.55,-379.19 196.45,-379.19"/>
+</g>
+<!-- V -->
+<g id="node3" class="node">
+<title>V</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M182.16,-305.05C182.16,-305.05 11.84,-276.95 11.84,-276.95 5.92,-275.98 5.92,-274.02 11.84,-273.05 11.84,-273.05 182.16,-244.95 182.16,-244.95 188.08,-243.98 199.92,-243.98 205.84,-244.95 205.84,-244.95 376.16,-273.05 376.16,-273.05 382.08,-274.02 382.08,-275.98 376.16,-276.95 376.16,-276.95 205.84,-305.05 205.84,-305.05 199.92,-306.02 188.08,-306.02 182.16,-305.05"/>
+<text text-anchor="middle" x="194" y="-271.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Matches approved hash?</text>
+</g>
+<!-- H&#45;&gt;V -->
+<g id="edge2" class="edge">
+<title>H&#45;&gt;V</title>
+<path fill="none" stroke="#71869e" d="M194,-335.91C194,-329.6 194,-322.16 194,-314.71"/>
+<polygon fill="#71869e" stroke="#71869e" points="196.45,-314.29 194,-307.29 191.55,-314.29 196.45,-314.29"/>
+</g>
+<!-- X -->
+<g id="node4" class="node">
+<title>X</title>
+<path fill="#f8e8e5" stroke="#8da2b9" d="M222,-190C222,-190 124,-190 124,-190 118,-190 112,-184 112,-178 112,-178 112,-166 112,-166 112,-160 118,-154 124,-154 124,-154 222,-154 222,-154 228,-154 234,-160 234,-166 234,-166 234,-178 234,-178 234,-184 228,-190 222,-190"/>
+<text text-anchor="middle" x="173" y="-168.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Stop &amp; review</text>
+</g>
+<!-- V&#45;&gt;X -->
+<g id="edge3" class="edge">
+<title>V&#45;&gt;X</title>
+<path fill="none" stroke="#71869e" d="M187.76,-243.97C184.65,-229.02 180.94,-211.18 178.02,-197.13"/>
+<polygon fill="#71869e" stroke="#71869e" points="180.39,-196.52 176.57,-190.16 175.59,-197.51 180.39,-196.52"/>
+<text text-anchor="middle" x="192" y="-221" font-family="DejaVu Sans" font-size="10.00" fill="#426384">No</text>
+</g>
+<!-- C -->
+<g id="node5" class="node">
+<title>C</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M442.16,-202.08C442.16,-202.08 268.84,-173.92 268.84,-173.92 262.92,-172.96 262.92,-171.04 268.84,-170.08 268.84,-170.08 442.16,-141.92 442.16,-141.92 448.08,-140.96 459.92,-140.96 465.84,-141.92 465.84,-141.92 639.16,-170.08 639.16,-170.08 645.08,-171.04 645.08,-172.96 639.16,-173.92 639.16,-173.92 465.84,-202.08 465.84,-202.08 459.92,-203.04 448.08,-203.04 442.16,-202.08"/>
+<text text-anchor="middle" x="454" y="-168.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Matches latest snapshot?</text>
+</g>
+<!-- V&#45;&gt;C -->
+<g id="edge4" class="edge">
+<title>V&#45;&gt;C</title>
+<path fill="none" stroke="#71869e" d="M250.1,-252.21C291.47,-236.14 347.81,-214.25 390.78,-197.56"/>
+<polygon fill="#71869e" stroke="#71869e" points="391.92,-199.74 397.56,-194.93 390.14,-195.18 391.92,-199.74"/>
+<text text-anchor="middle" x="340" y="-221" font-family="DejaVu Sans" font-size="10.00" fill="#426384">Yes</text>
+</g>
+<!-- R -->
+<g id="node6" class="node">
+<title>R</title>
+<path fill="#e3efe8" stroke="#8da2b9" d="M466.5,-101C466.5,-101 327.5,-101 327.5,-101 321.5,-101 315.5,-95 315.5,-89 315.5,-89 315.5,-77 315.5,-77 315.5,-71 321.5,-65 327.5,-65 327.5,-65 466.5,-65 466.5,-65 472.5,-65 478.5,-71 478.5,-77 478.5,-77 478.5,-89 478.5,-89 478.5,-95 472.5,-101 466.5,-101"/>
+<text text-anchor="middle" x="397" y="-79.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Reuse latest version</text>
+</g>
+<!-- C&#45;&gt;R -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;R</title>
+<path fill="none" stroke="#71869e" d="M435.34,-142.51C427.85,-131.08 419.32,-118.07 412.22,-107.22"/>
+<polygon fill="#71869e" stroke="#71869e" points="414.1,-105.63 408.21,-101.12 410,-108.31 414.1,-105.63"/>
+<text text-anchor="middle" x="432" y="-118" font-family="DejaVu Sans" font-size="10.00" fill="#426384">Yes</text>
+</g>
+<!-- N -->
+<g id="node7" class="node">
+<title>N</title>
+<path fill="#dce8f3" stroke="#8da2b9" d="M648,-101C648,-101 514,-101 514,-101 508,-101 502,-95 502,-89 502,-89 502,-77 502,-77 502,-71 508,-65 514,-65 514,-65 648,-65 648,-65 654,-65 660,-71 660,-77 660,-77 660,-89 660,-89 660,-95 654,-101 648,-101"/>
+<text text-anchor="middle" x="581" y="-79.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Create next version</text>
+</g>
+<!-- C&#45;&gt;N -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;N</title>
+<path fill="none" stroke="#71869e" d="M490.73,-145.84C509.56,-132.94 532.22,-117.41 550.13,-105.15"/>
+<polygon fill="#71869e" stroke="#71869e" points="551.62,-107.1 556.01,-101.12 548.85,-103.05 551.62,-107.1"/>
+<text text-anchor="middle" x="539" y="-118" font-family="DejaVu Sans" font-size="10.00" fill="#426384">No</text>
+</g>
+<!-- P -->
+<g id="node8" class="node">
+<title>P</title>
+<path fill="#f3f6fa" stroke="#8da2b9" d="M671,-36C671,-36 491,-36 491,-36 485,-36 479,-30 479,-24 479,-24 479,-12 479,-12 479,-6 485,0 491,0 491,0 671,0 671,0 677,0 683,-6 683,-12 683,-12 683,-24 683,-24 683,-30 677,-36 671,-36"/>
+<text text-anchor="middle" x="581" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#19334f">Preserve earlier snapshots</text>
+</g>
+<!-- N&#45;&gt;P -->
+<g id="edge7" class="edge">
+<title>N&#45;&gt;P</title>
+<path fill="none" stroke="#71869e" d="M581,-64.78C581,-58.26 581,-50.69 581,-43.61"/>
+<polygon fill="#71869e" stroke="#71869e" points="583.45,-43.19 581,-36.19 578.55,-43.19 583.45,-43.19"/>
+</g>
+</g>
+</g><path d="M32 648 H868" stroke="#dce5ee"/><text x="32" y="670" font-family="DejaVu Sans" font-size="12" fill="#426384">Personal Knowledge Engineering</text><text x="868" y="670" font-family="DejaVu Sans" font-size="11" text-anchor="end" fill="#426384">© 2026 Seoyeon Cho · All Rights Reserved</text></svg>

@@ -1,0 +1,8 @@
+flowchart TD
+ L["Acquire lock"] --> S["Staging directory"]
+ S --> W["Write article, preview, manifest"]
+ W --> F{"All writes succeeded?"}
+ F -->|Yes| R["Rename to final version"]
+ F -->|No| C["Abort and clean staging"]
+ R --> U["Release lock"]
+ C --> U

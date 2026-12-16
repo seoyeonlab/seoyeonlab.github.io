@@ -1,0 +1,10 @@
+flowchart TD
+ N["Notion source revision"] --> R["Renderer"]
+ G["Engine commit and configuration"] --> R
+ R --> B["Body HTML"]
+ R --> P["Preview HTML"]
+ B --> M["Snapshot manifest"]
+ P --> M
+ A["Approval evidence"] --> M
+ M --> E["Publication event ledger"]
+ E --> T["Tistory URL"]

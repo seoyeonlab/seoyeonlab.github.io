@@ -1,0 +1,10 @@
+stateDiagram-v2
+ [*] --> Draft
+ Draft --> InReview
+ InReview --> Draft: Revision
+ InReview --> Approved: Human review
+ Approved --> Archived: Hash validation
+ Approved --> InReview: Hash mismatch
+ Archived --> Published: Verified publication
+ Archived --> Archived: Publication failure
+ Published --> Draft: New revision
