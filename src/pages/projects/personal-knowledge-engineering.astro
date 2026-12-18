@@ -10,7 +10,7 @@ const verified = status.capabilities.filter(item => item.verified).length;
       <p class="eyebrow">ENGINEERING LAB / PROJECT DASHBOARD</p>
       <h1>Personal Knowledge Engineering</h1>
       <p class="subtitle">From personal knowledge to reusable engineering assets.</p>
-      <div class="summary"><span class="achievement">First assisted publication achieved</span><span>Updated <time datetime={status.updated}>{status.updated}</time></span></div>
+      <div class="summary"><span class="achievement">v1.0 assisted publication verified</span><span>Updated <time datetime={status.updated}>{status.updated}</time></span></div>
     </section>
     <section aria-label="Engineering metrics" class="metrics">
       {status.metrics.map(metric => <article class="metric"><h2>{metric.label}</h2><strong>{metric.value}</strong><p>{metric.detail}</p></article>)}
@@ -18,13 +18,13 @@ const verified = status.capabilities.filter(item => item.verified).length;
     <section class="panel">
       <div class="panel-heading"><div><p class="eyebrow">01 / CAPABILITIES</p><h2>Pipeline status</h2></div><span class="count">{verified} / {status.capabilities.length} verified</span></div>
       <progress value={verified} max={status.capabilities.length} aria-label="Verified capabilities"></progress>
-      <ul class="capabilities">{status.capabilities.map(item => <li><span><span class:list={['dot', {done:item.verified}]} aria-hidden="true">{item.verified ? '✓' : '○'}</span>{item.name}</span><span class:list={['state', {done:item.verified}]}>{item.verified ? 'Verified' : 'Planned'}</span></li>)}</ul>
-      <p class="note">Capability count, not estimated percentage of project completion. Verification is based on the reported local execution and user-confirmed publication.</p>
+      <ul class="capabilities">{status.capabilities.map(item => <li><span><span class:list={['dot', {done:item.verified}]} aria-hidden="true">{item.verified ? '✓' : '○'}</span>{item.name}</span><span class:list={['state', {done:item.verified}]}>{item.state ?? (item.verified ? 'Verified' : 'Planned')}</span></li>)}</ul>
+      <p class="note">Verification reflects reported user-environment runs and publication confirmations. Development tests are labeled separately.</p>
     </section>
     <section class="panel"><p class="eyebrow">02 / MILESTONES</p><h2>Engineering timeline</h2>
       <ol class="timeline">{status.milestones.map(item => <li><time datetime={item.date}>{item.date}</time><h3>{item.title}</h3><p>{item.description}</p><a href={item.href}>View related article →</a></li>)}</ol>
     </section>
-    <section class="panel"><p class="eyebrow">03 / NEXT STEPS</p><h2>Beyond the first publication</h2><p lang="ko">현재는 승인된 제목과 HTML을 생성하여 사용자가 티스토리 에디터에 입력하고 발행하는 반자동 파이프라인이다. 향후 발행 이벤트 원장, 다중 콘텐츠 처리, 이미지 관리 및 허용된 연동 방식으로 확장할 예정이다.</p><a href="/series/personal-knowledge-engineering/">Explore the engineering series →</a><p class="note">Metrics are maintained in a reviewed JSON snapshot, not a live telemetry feed. Private source code and internal identifiers are excluded.</p></section>
+    <section class="panel"><p class="eyebrow">03 / NEXT STEPS</p><h2>v1.0 publication workflow</h2><p lang="ko">v1.0의 승인본 보관, 티스토리 인계 파일 확인, 수동 게시와 발행 URL 원장 기록을 사용자 환경에서 확인했다. 선택한 로컬 이미지 번들은 발행 준비 단계에서 별도로 검증할 수 있다.</p><a href="/series/personal-knowledge-engineering/">Explore the engineering series →</a><p class="note">Metrics come from a reviewed JSON snapshot.</p></section>
   </div>
 </BaseLayout>
 <style>
