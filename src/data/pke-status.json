@@ -1,117 +1,117 @@
 {
-  "updated": "2026-12-18",
-  "metrics": [
-    {
-      "label": "Regression tests",
-      "value": "221 / 221",
-      "detail": "v1.0 regression suite · Python 3.12"
-    },
-    {
-      "label": "Latest module",
-      "value": "v1.0",
-      "detail": "Publication Workflow"
-    },
-    {
-      "label": "Pipeline publications",
-      "value": "03",
-      "detail": "Human-assisted · Tistory"
-    },
-    {
-      "label": "Artifact integrity",
-      "value": "2 / 2",
-      "detail": "SHA-256 verified"
-    }
-  ],
-  "capabilities": [
-    {
-      "name": "Notion extraction & normalization",
-      "verified": true
-    },
-    {
-      "name": "Markdown & HTML transformation",
-      "verified": true
-    },
-    {
-      "name": "Content versioning & archive",
-      "verified": true
-    },
-    {
-      "name": "Idempotency & artifact integrity",
-      "verified": true
-    },
-    {
-      "name": "Pre-publication validation",
-      "verified": true
-    },
-    {
-      "name": "Publication payload & handoff",
-      "verified": true
-    },
-    {
-      "name": "First human-assisted publication",
-      "verified": true
-    },
-    {
-      "name": "Publication event ledger",
-      "verified": true,
-      "state": "User confirmed"
-    },
-    {
-      "name": "Multi-content processing",
-      "verified": true
-    },
-    {
-      "name": "Local image mapping and storage",
-      "verified": true,
-      "state": "User confirmed"
-    },
-    {
-      "name": "v1.0 handoff workflow",
-      "verified": true,
-      "state": "User confirmed"
-    },
-    {
-      "name": "Tistory remote submission",
-      "verified": false,
-      "state": "Manual"
-    }
-  ],
-  "milestones": [
-    {
-      "date": "2026-12-15",
-      "title": "Project kickoff & website MVP",
-      "description": "Notion registry, Astro website, CI/CD and first architecture article.",
-      "href": "/articles/personal-knowledge-engineering-01/"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Versioned content & validation",
-      "description": "Approved HTML snapshot, idempotent reuse and verified artifact hashes.",
-      "href": "/articles/content-versioning-architecture/"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "First end-to-end assisted publication",
-      "description": "165 regression tests passed locally. Approved HTML delivered to Tistory through a human-reviewed handoff.",
-      "href": "https://tina-dev-story.tistory.com/419"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Multi-content processing & second assisted publication",
-      "description": "172 regression tests passed locally. Two configured content IDs, isolated archives and automatic exclusion of editorial blocks. Second Tistory publication completed with manually added tags.",
-      "href": "https://tina-dev-story.tistory.com/420"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Approved local image stored",
-      "description": "User confirmed PNG storage after asset plan approval. The v0.9 package passed 216 tests and commit 4d2e72f was pushed.",
-      "href": "/articles/pke-technical-evolution/"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "v1.0 workflow verified in use",
-      "description": "Approved snapshot archived, handoff verified, Tistory post published manually and URL recorded in the publication ledger. Publication confirmed by the operator.",
-      "href": "https://tina-dev-story.tistory.com/421"
-    }
-  ]
+    "updated":  "2026-12-21",
+    "metrics":  [
+                    {
+                        "label":  "Regression tests",
+                        "value":  "233 / 233",
+                        "detail":  "Passed in reconstructed environment; 233 tests executed on Windows"
+                    },
+                    {
+                        "label":  "Latest module",
+                        "value":  "v1.0",
+                        "detail":  "Publication Workflow"
+                    },
+                    {
+                        "label":  "Pipeline publications",
+                        "value":  "03",
+                        "detail":  "Human-assisted · Tistory"
+                    },
+                    {
+                        "label":  "Artifact integrity",
+                        "value":  "2 / 2",
+                        "detail":  "SHA-256 verified"
+                    }
+                ],
+    "capabilities":  [
+                         {
+                             "name":  "Notion extraction \u0026 normalization",
+                             "verified":  true
+                         },
+                         {
+                             "name":  "Markdown \u0026 HTML transformation",
+                             "verified":  true
+                         },
+                         {
+                             "name":  "Content versioning \u0026 archive",
+                             "verified":  true
+                         },
+                         {
+                             "name":  "Idempotency \u0026 artifact integrity",
+                             "verified":  true
+                         },
+                         {
+                             "name":  "Pre-publication validation",
+                             "verified":  true
+                         },
+                         {
+                             "name":  "Publication payload \u0026 handoff",
+                             "verified":  true
+                         },
+                         {
+                             "name":  "First human-assisted publication",
+                             "verified":  true
+                         },
+                         {
+                             "name":  "Publication event ledger",
+                             "verified":  true,
+                             "state":  "User confirmed"
+                         },
+                         {
+                             "name":  "Multi-content processing",
+                             "verified":  true
+                         },
+                         {
+                             "name":  "Local image mapping and storage",
+                             "verified":  true,
+                             "state":  "User confirmed"
+                         },
+                         {
+                             "name":  "v1.0 handoff workflow",
+                             "verified":  true,
+                             "state":  "User confirmed"
+                         },
+                         {
+                             "name":  "Tistory remote submission",
+                             "verified":  false,
+                             "state":  "Manual"
+                         }
+                     ],
+    "milestones":  [
+                       {
+                           "date":  "2026-12-15",
+                           "title":  "Project kickoff \u0026 website MVP",
+                           "description":  "Notion registry, Astro website, CI/CD and first architecture article.",
+                           "href":  "/articles/personal-knowledge-engineering-01/"
+                       },
+                       {
+                           "date":  "2026-12-16",
+                           "title":  "Versioned content \u0026 validation",
+                           "description":  "Approved HTML snapshot, idempotent reuse and verified artifact hashes.",
+                           "href":  "/articles/content-versioning-architecture/"
+                       },
+                       {
+                           "date":  "2026-12-16",
+                           "title":  "First end-to-end assisted publication",
+                           "description":  "165 regression tests passed locally. Approved HTML delivered to Tistory through a human-reviewed handoff.",
+                           "href":  "https://tina-dev-story.tistory.com/419"
+                       },
+                       {
+                           "date":  "2026-12-16",
+                           "title":  "Multi-content processing \u0026 second assisted publication",
+                           "description":  "172 regression tests passed locally. Two configured content IDs, isolated archives and automatic exclusion of editorial blocks. Second Tistory publication completed with manually added tags.",
+                           "href":  "https://tina-dev-story.tistory.com/420"
+                       },
+                       {
+                           "date":  "2026-12-17",
+                           "title":  "Approved local image stored",
+                           "description":  "User confirmed PNG storage after asset plan approval. The v0.9 package passed 216 tests and commit 4d2e72f was pushed.",
+                           "href":  "/articles/pke-technical-evolution/"
+                       },
+                       {
+                           "date":  "2026-12-18",
+                           "title":  "v1.0 workflow verified in use",
+                           "description":  "Approved snapshot archived, handoff verified, Tistory post published manually and URL recorded in the publication ledger. Publication confirmed by the operator.",
+                           "href":  "https://tina-dev-story.tistory.com/421"
+                       }
+                   ]
 }
