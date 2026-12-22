@@ -15,6 +15,8 @@ tags:
   - Notion
   - GitHub
   - AI
+seriesSection: "overview"
+sectionOrder: 1
 ---
 
 ## 1. Background — 왜 이 프로젝트를 시작했는가

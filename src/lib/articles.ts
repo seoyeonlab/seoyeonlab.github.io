@@ -5,6 +5,7 @@ export interface Article {
   seriesId?: string; articleType?: 'part' | 'deep-dive'; episode?: number;
   language?: 'ko' | 'en'; author?: string; tags?: string[]; href: string;
   contentId?: string; category?: string;
+  seriesSection?: string; sectionOrder?: number;
 }
 interface MarkdownModule { frontmatter: Omit<Article, 'href'>; url?: string }
 export const posts: Article[] = Object.entries(import.meta.glob<MarkdownModule>('../pages/articles/*.md', { eager: true }))

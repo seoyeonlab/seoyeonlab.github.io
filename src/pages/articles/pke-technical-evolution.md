@@ -14,6 +14,8 @@ tags:
   - Data Engineering
   - Data Quality
   - Data Governance
+seriesSection: "roadmap"
+sectionOrder: 1
 ---
 
 ## 01. Background — 개발 과정에서 기술 지식을 축적하기

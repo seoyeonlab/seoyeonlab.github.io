@@ -14,6 +14,8 @@ tags:
   - CLI
   - Software Architecture
   - Data Engineering
+seriesSection: "code-review"
+sectionOrder: 101
 ---
 
 > 코드 리뷰 · 2026-12-22 · 기준 커밋 b367b18 (리뷰용 소스 스냅샷 `pke-code-review.zip`). 실제 소스 정적 리뷰이며, 이번 학습에서 새 테스트 실행이나 코드 수정은 하지 않았다. Python 문법에 아직 익숙하지 않은 상태에서 실행 구조와 인자 분석을 먼저 이해하는 것을 목표로 한다.

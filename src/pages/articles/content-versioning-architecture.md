@@ -14,6 +14,8 @@ tags:
   - Python
   - GitHub
   - Governance
+seriesSection: "architecture"
+sectionOrder: 1
 ---
 
 ## 01. Background — 원고를 데이터 자산으로 바라보기

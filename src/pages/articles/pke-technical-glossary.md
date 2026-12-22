@@ -14,6 +14,8 @@ tags:
   - Python
   - Web Development
   - Governance
+seriesSection: "reference"
+sectionOrder: 1
 ---
 
 ## 01. About This Glossary

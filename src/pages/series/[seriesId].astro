@@ -2,13 +2,41 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { series, byEpisode } from '../../lib/articles';
+import { groupSections } from '../../lib/series-sections.mjs';
 export function getStaticPaths() { return series.map(s => ({ params: { seriesId: s.id }, props: { entry: s } })); }
 const { entry } = Astro.props;
+const sections = groupSections(entry.id, entry.posts);
 const main = entry.posts.filter(p => p.articleType !== 'deep-dive').sort(byEpisode);
 const deep = entry.posts.filter(p => p.articleType === 'deep-dive').sort(byEpisode);
 ---
 <BaseLayout title={entry.title} description={entry.description}>
-  <section class="wrap section page-intro"><a class="series-explore" href="/series/">← All Series</a><p class="eyebrow">ENGINEERING SERIES</p><h1>{entry.title}</h1><p>{entry.description}</p></section>
-  <section class="wrap section"><h2>Main Articles</h2>{main.length ? main.map(p => <ArticleCard {...p}/>) : <p class="empty-state">Published main articles will appear here.</p>}</section>
-  <section class="wrap section"><h2>Deep Dives</h2>{deep.length ? deep.map(p => <ArticleCard {...p}/>) : <p class="empty-state">Published deep dives will appear here.</p>}</section>
+  <section class="wrap section page-intro">
+    <a class="series-explore" href="/series/">← All Series</a>
+    <p class="eyebrow">ENGINEERING SERIES</p>
+    <h1>{entry.title}</h1><p>{entry.description}</p>
+    {sections && <nav class="section-nav" aria-label="Series sections">
+      {sections.map(s => <a href={`#${s.id}`}>{s.title}</a>)}
+    </nav>}
+  </section>
+  {sections ? sections.map(s => (
+    <section class="wrap section series-group" id={s.id}>
+      <div class="section-heading">
+        <h2>{s.title}</h2>
+        {'href' in s && s.href && <a class="series-explore" href={s.href}>Explore code review →</a>}
+      </div>
+      <p class="section-description">{s.description}</p>
+      {s.posts.length ? s.posts.map(p => <ArticleCard {...p}/>) : <p class="empty-state">Published articles will appear here.</p>}
+    </section>
+  )) : <>
+    <section class="wrap section"><h2>Main Articles</h2>{main.length ? main.map(p => <ArticleCard {...p}/>) : <p class="empty-state">Published main articles will appear here.</p>}</section>
+    <section class="wrap section"><h2>Deep Dives</h2>{deep.length ? deep.map(p => <ArticleCard {...p}/>) : <p class="empty-state">Published deep dives will appear here.</p>}</section>
+  </>}
 </BaseLayout>
+<style>
+  .section-nav { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin-top: 1.6rem; }
+  .section-nav a { padding: .35rem .65rem; border: 1px solid #dce1e6; border-radius: 4px; font-size: .85rem; }
+  .series-group { scroll-margin-top: 1rem; }
+  .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; }
+  .section-heading h2 { margin-bottom: 0; }
+  .section-description { margin: .45rem 0 1.2rem; color: #536477; }
+</style>

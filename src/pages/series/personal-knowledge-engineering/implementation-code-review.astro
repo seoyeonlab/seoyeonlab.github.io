@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import { posts } from '../../../lib/articles';
+import { pkeId, bySectionOrder } from '../../../lib/series-sections.mjs';
+const reviews = posts.filter(p => p.seriesId === pkeId && p.seriesSection === 'code-review').sort(bySectionOrder);
+const nextReview = !reviews.some(p => p.sectionOrder === 102);
+const title = 'PKE — Implementation & Code Review';
+const description = 'PKE 발행 엔진을 직접 이해하고 운영하기 위한 소스 코드 리뷰 시리즈';
+---
+<BaseLayout title={title} description={description}>
+  <section class="wrap section page-intro">
+    <a class="series-explore" href="/series/personal-knowledge-engineering/">← Personal Knowledge Engineering</a>
+    <p class="eyebrow">IMPLEMENTATION &amp; CODE REVIEW</p>
+    <h1>{title}</h1>
+    <p>AI의 지원으로 구현한 PKE 엔진의 설계 의도, 소스 코드와 실행 흐름을 직접 이해하기 위한 학습 기록이다. 기술 개념과 구현 코드를 함께 검토하며, 독립적으로 실행하고 유지보수할 수 있는 역량을 기르는 것을 목표로 한다.</p>
+  </section>
+  <section class="wrap section">
+    <h2>Published Code Reviews</h2>
+    {reviews.length ? reviews.map(p => <ArticleCard {...p}/>) : <p class="empty-state">Published code reviews will appear here.</p>}
+  </section>
+  {nextReview && <section class="wrap section">
+    <h2>Next Review</h2><p>01-2. Command Dispatch &amp; Execution Control — 학습 예정</p>
+  </section>}
+  <section class="wrap section">
+    <h2>Related Documents</h2>
+    <p><a class="series-explore" href="/articles/pke-technical-evolution/">Technical Evolution &amp; Learning Roadmap →</a></p>
+  </section>
+</BaseLayout>
