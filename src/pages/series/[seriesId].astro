@@ -34,7 +34,23 @@ const deep = entry.posts.filter(p => p.articleType === 'deep-dive').sort(byEpiso
 </BaseLayout>
 <style>
   .section-nav { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin-top: 1.6rem; }
-  .section-nav a { padding: .35rem .65rem; border: 1px solid #dce1e6; border-radius: 4px; font-size: .85rem; }
+  .page-intro .section-nav a {
+    padding: .45rem .8rem;
+    border: 1px solid #B8C8D8;
+    border-radius: 5px;
+    background-color: #E8EEF5;
+    color: #243E5C;
+    font-size: .85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color .2s, color .2s;
+  } 
+  .page-intro .section-nav a:hover,
+  .page-intro .section-nav a:focus-visible {
+    background-color: #15263B;
+    border-color: #15263B;
+    color: #FFFFFF;
+  }
   .series-group { scroll-margin-top: 1rem; }
   .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; }
   .section-heading h2 { margin-bottom: 0; }
